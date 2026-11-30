@@ -160,3 +160,21 @@ html{scroll-behavior:smooth}
 .launch-preview-visual[data-kind="cyber"]{background-image:radial-gradient(circle at 50% 40%,#82ffad45,transparent 58%),linear-gradient(145deg,#102947,#061728);background-size:cover}
 .launch-preview-visual[data-kind="cyber"]::after{content:"⛨";position:absolute;inset:0;display:grid;place-items:center;font-size:150px;font-weight:900;color:#bdff9a;text-shadow:0 0 28px #94ff8b9e,0 8px 40px #020c1c;pointer-events:none}
 .launch-preview-play{z-index:3}
+
+/* Horizon: aurora edition. Preserve the original WebGL scene and all destinations. */
+:root{--launch-lime:#d4ff9c;--launch-blue:#8eeaff}
+.launch-masthead{background:linear-gradient(115deg,#10162aef,#242047df,#0a2033ed);border-color:#b9c5ff70;box-shadow:inset 0 1px #ffffff45,0 18px 65px #020417aa}
+.launch-hero{background:radial-gradient(ellipse at 78% 35%,#563b9277,transparent 55%),radial-gradient(ellipse at 30% 85%,#124b6377,transparent 55%),linear-gradient(130deg,#050817,#10152d 55%,#080a20)}
+.launch-hero .halo{background:radial-gradient(circle at 75% 47%,#a07cff45,transparent 43%)}
+.launch-copy h1 .hero-neon{background-image:linear-gradient(105deg,#b5a0ff,#78e9ff 60%,#e0ffcf);filter:drop-shadow(0 0 24px #9e91ff55)}
+.launch-portal-halo{border-color:#b9a4ff88;box-shadow:0 0 90px #9874ff66,inset 0 0 80px #5adfff44}
+.launch-portal-halo::after{inset:28px;border-color:#b8efff77}
+.launch-actions .cta-primary,.launch-nav-cta{background:linear-gradient(115deg,#e1ffb3,#8eeaff);border-color:#dcfff0;box-shadow:0 8px 35px #86d9ff44;color:#102131!important}
+.launch-feature{background:linear-gradient(145deg,#25264cdd,#0c2036e8);border-radius:22px;box-shadow:inset 0 1px #ffffff35,0 18px 45px #01081788}
+.launch-feature-icon{border:1px solid color-mix(in srgb,var(--feature-accent),transparent 45%);border-radius:22%;background:radial-gradient(circle at 25% 20%,#ffffff26,transparent 75%);transform:rotate(-8deg);box-shadow:inset 0 1px #ffffff44,5px 6px 0 #080e27}
+.launch-story{background:radial-gradient(ellipse at 70% 0%,#43357377,transparent 65%),#0b1429;border-color:#a6b7ff44}
+.launch-story-visual,.launch-story-preview{border-color:#a5baff77;box-shadow:0 18px 55px #03081999,inset 0 1px #ffffff33}
+.atlas-card{transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.atlas-card:hover,.atlas-card:focus-visible{box-shadow:0 22px 55px #0008,0 0 35px color-mix(in srgb,var(--atlas-accent) 25%,transparent)}
+@media(prefers-reduced-motion:no-preference) and (min-width:900px){.launch-portal-halo::after{animation:aurora-orbit 45s linear infinite}.launch-feature-icon{animation:aurora-float 6s ease-in-out infinite}.launch-feature:nth-child(2) .launch-feature-icon{animation-delay:-1.5s}.launch-feature:nth-child(3) .launch-feature-icon{animation-delay:-3s}.launch-feature:nth-child(4) .launch-feature-icon{animation-delay:-4.5s}}
+@keyframes aurora-orbit{to{transform:rotate(360deg)}}@keyframes aurora-float{50%{transform:translateY(-5px) rotate(-4deg)}}

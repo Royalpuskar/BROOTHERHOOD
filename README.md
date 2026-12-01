@@ -6,14 +6,14 @@
 
 **THINK. BUILD. SECURE. INNOVATE.**
 
-**HORIZON 2026 · CRACK THE EGG · SDG 4: QUALITY EDUCATION**
+**INTERACTIVE LEARNING · SDG 4: QUALITY EDUCATION**
 
 ### [EXPLORE THE LIVE DIGITAL UNIVERSE](https://royalpuskar.github.io/BROOTHERHOOD/)
 
 **Explore nine floating 3D worlds:** https://royalpuskar.github.io/BROOTHERHOOD/experience/  
 **Interactive science labs:** https://royalpuskar.github.io/BROOTHERHOOD/legacy/  
 **3D Biology:** https://royalpuskar.github.io/BROOTHERHOOD/pocket-3d-lab/  
-**Open Horizon Connect:** https://royalpuskar.github.io/BROOTHERHOOD/horizon/  
+**Open Campus Connect:** https://royalpuskar.github.io/BROOTHERHOOD/horizon/  
 **Open Pro Code Studio:** https://royalpuskar.github.io/BROOTHERHOOD/studio/  
 **Programming Academy:** https://royalpuskar.github.io/BROOTHERHOOD/#programming-academy
 
@@ -23,7 +23,7 @@
 
 ---
 
-## Horizon 2026 — Submission-ready cinematic homepage
+## Cinematic learning homepage
 
 **Entry URL:** https://royalpuskar.github.io/BROOTHERHOOD/
 
@@ -33,7 +33,7 @@ BROOTHERHOOD’s homepage brings its learning worlds together in an original cin
 
 The real buttons open real experiences. "Take the 3D Tour" starts the actual automated, stop-able Three.js guided fly-through **only once 3D is ready**, and respects reduced-motion settings. The top search opens a working, keyboard-friendly menu with actual lesson destinations. The showcase's next/previous/dot controls change the featured item and its link.
 
-**Demonstration flow for judges:** enter the homepage → guided 3D tour → Code Studio → Pocket 3D Lab → CS Study Lab → Cyber Arena → Horizon Connect. The 3D world and lesson simulations are real client-side interactions. The Code Studio uses a real external Judge0-compatible compilation API on Run. The Horizon Connect event platform is a clearly identified static demo until an external Python/MySQL backend is deployed. No fake authentication, results, livestream, or prerecorded demonstration video is implied by the new homepage.
+**Demonstration flow for judges:** enter the homepage → guided 3D tour → Code Studio → Pocket 3D Lab → CS Study Lab → Cyber Arena → Campus Connect. The 3D world and lesson simulations are real client-side interactions. The Code Studio uses a real external Judge0-compatible compilation API on Run. The Campus Connect event platform is a clearly identified static demo until an external Python/MySQL backend is deployed. No fake authentication, results, livestream, or prerecorded demonstration video is implied by the new homepage.
 
 ## Computer Science Study Lab — Your Customizable Syllabus
 
@@ -71,7 +71,7 @@ BROOTHERHOOD now has a more distinctive visual system centered on an original **
 - **Real camera interaction:** select any of nine destinations, drag with mouse or a finger to orbit, scroll or pinch to zoom, reset the view, or take a guided camera tour.
 - **Real controls:** night/dawn lighting and high-detail/performance rendering are connected to the live Three.js scene, not cosmetic buttons. Reduced-motion users can still navigate and adjust the camera without forced animation.
 - **Responsive and optional:** dynamically capped device pixel ratios, reduced geometry on phones, performance mode that hides extra 3D debris/clouds, and fully usable ordinary text links when WebGL is unavailable.
-- **Consistent identity:** the shared branded orbit mark appears on the homepage, 3D expedition, developer studio and Horizon Connect dashboard.
+- **Consistent identity:** the shared branded orbit mark appears on the homepage, 3D expedition, developer studio and Campus Connect dashboard.
 
 This is **stylized, physically based procedural 3D**, not photogrammetry or a claim of photorealistic scanned assets. The performance and rendering depend on hardware and the version-pinned Three.js CDN. The programming compiler and Horizon backend requirements remain unchanged.
 
@@ -90,7 +90,7 @@ The home page and full-screen WebGL expedition now connect nine working educatio
 | Cybersecurity · Cyber Shield | Defensive threat recognition and scenario missions |
 | Programming · Code Nexus | Real compiler-connected programming IDE (external service dependency) |
 | Artificial Intelligence · AI Laboratory | Interactive browser-side classification exercise |
-| Horizon Connect | Event dashboard with live functionality when the separately hosted backend is connected |
+| Campus Connect | Event dashboard with live functionality when the separately hosted backend is connected |
 | Builders Realm | Software architecture model and interactive learning tasks |
 
 Each 3D world has a distinctive original procedural sculpture: a stylized anatomical heart, a circuit sculpture, mathematical crystal, tree island with a waterfall, cybersecurity shield, neural network, code terminal, city skyline, or architecture stack. Select them from an accessible directory, use optional fly-through camera controls, and open the corresponding working lesson. On the main page the same destinations appear as animated, keyboard-accessible floating learning cards, with real category filters.
@@ -111,7 +111,7 @@ A **separate, original high-school biology website** with a rotatable and zoomab
 
 BROOTHERHOOD now contains an **original interactive 3D world**, not just a pre-rendered 3D illustration. The main homepage shares the same real-time WebGL engine with a full-screen exploratory journey.
 
-- Nine **clickable floating gateway islands** connect directly to Biology, Physics, Mathematics, Environmental Science, Cybersecurity, AI, Code Studio, Horizon Connect and Builders' Realm.
+- Nine **clickable floating gateway islands** connect directly to Biology, Physics, Mathematics, Environmental Science, Cybersecurity, AI, Code Studio, Campus Connect and Builders' Realm.
 - A luminous **orbital engine**, rotating gyroscopes, translucent gateways, crystal structures, futuristic city skyline and network constellation are built in procedural Three.js with real geometry and depth.
 - The articulated explorer character is **stylized and procedurally modeled**, not a photorealistic imported rigged character.
 - **Animated flight paths** move the virtual camera toward selected destinations. The full-screen experience includes a guided tour, keyboard shortcuts 1–5, arrow-key controls, mouse parallax and touch swipes.
@@ -121,9 +121,9 @@ BROOTHERHOOD now contains an **original interactive 3D world**, not just a pre-r
 
 The full-screen experience is at [**/experience/**](https://royalpuskar.github.io/BROOTHERHOOD/experience/). Rendering uses Three.js 0.180.0 from a version-pinned public CDN; an Internet connection may be needed for the first 3D load. The underlying programming and event features remain at their existing URLs.
 
-## Horizon Connect — integrated smart event platform
+## Campus Connect — integrated smart event platform
 
-### [OPEN HORIZON CONNECT DASHBOARD](https://royalpuskar.github.io/BROOTHERHOOD/horizon/)
+### [OPEN CAMPUS CONNECT DASHBOARD](https://royalpuskar.github.io/BROOTHERHOOD/horizon/)
 
 The independent BROOTHERHOOD Horizon concept now includes a connected **12-feature event application**, not only an animation or an academic assignment mock-up: bilingual Horizon guide (server-connected Gemini or explicit FAQ fallback), event schedule, signed-QR registration and one-time attendance, cybersecurity challenges, innovation expo submissions/voting, polling, live-point leaderboard, opt-in student networking, explainable career guidance, campus location links, verifiable PDF certificates and a role-protected admin console.
 

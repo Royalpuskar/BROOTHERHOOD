@@ -2,14 +2,14 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#09142f">
-<meta name="description" content="Horizon Connect by BROOTHERHOOD: event intelligence, cybersecurity, registration, innovation expo, live polling and digital certificates. An independent prototype with explicitly labeled demo data.">
-<title>HORIZON CONNECT | BROOTHERHOOD</title>
+<meta name="description" content="Campus Connect by BROOTHERHOOD: event intelligence, cybersecurity, registration, innovation expo, live polling and digital certificates. An independent prototype with explicitly labeled demo data.">
+<title>CAMPUS CONNECT | BROOTHERHOOD</title>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./portal.css">
 </head><body data-theme="dark">
 <a class="skip" href="#content">Skip to content</a>
 <div class="portal">
 <header class="mast">
- <a class="brand" href="../"><span class="brand-mark"><img src="../assets/brand-mark.svg" alt="" width="40" height="40"></span><span><strong>HORIZON CONNECT</strong><small>Powered by BROOTHERHOOD · Independent prototype</small></span></a>
+ <a class="brand" href="../"><span class="brand-mark"><img src="../assets/brand-mark.svg" alt="" width="40" height="40"></span><span><strong>CAMPUS CONNECT</strong><small>Powered by BROOTHERHOOD · Independent prototype</small></span></a>
  <div class="mast-actions"><span id="live-indicator" class="server-status" role="status"><i></i> Demo preview</span><button type="button" id="theme-btn" title="Switch dark and light appearance">☼ Theme</button><button type="button" id="api-btn" title="Connect backend">⚙ Backend</button><button type="button" id="login-btn" class="sign-button">Sign in</button><button type="button" id="logout-btn" hidden>Sign out</button></div>
 </header>
 <div class="portal-grid">
@@ -24,7 +24,7 @@
   <a href="#expo" data-link="expo">◈ <span>Innovation Expo</span></a>
   <a href="#polls" data-link="polls">◉ <span>Live Polls</span></a>
   <a href="#leaderboard" data-link="leaderboard">🏆 <span>Leaderboard</span></a>
-  <a href="#connect" data-link="connect">⌁ <span>Horizon Connect</span></a>
+  <a href="#connect" data-link="connect">⌁ <span>Campus Connect</span></a>
   <a href="#careers" data-link="careers">◇ <span>Career Guidance</span></a>
   <a href="#navigation" data-link="navigation">⌖ <span>Campus Navigation</span></a>
   <a href="#certificate" data-link="certificate">✦ <span>Certificates</span></a>
@@ -64,7 +64,7 @@
 
  <section class="module" id="leaderboard"><div class="module-heading"><div><p class="kicker">07 / HORIZON LEADERBOARD</p><h2>Progress you can prove.</h2><p>Points are awarded by server-validated actions, not by editable browser counters. Public names are anonymized.</p></div><span class="module-icon">🏆</span></div><div class="surface"><div id="leaderboard-list" class="leaderboard-list"></div></div></section>
 
- <section class="module" id="connect"><div class="module-heading"><div><p class="kicker">08 / HORIZON CONNECT</p><h2>Find your future collaborators.</h2><p>Discover opt-in student profiles and interest-based communities. Private profiles are never publicly listed.</p></div><span class="module-icon">⌁</span></div><div class="dual-layout"><div class="surface"><h3>Communities</h3><div id="community-list"></div></div><div class="surface"><h3>Student connections</h3><div id="profile-list"></div><form id="profile-form"><label for="profile-interests">Your interests (comma separated)</label><input id="profile-interests" placeholder="AI, Cybersecurity, Web Development"><label class="checkline"><input id="public-profile" type="checkbox"> Make my name and interests discoverable</label><button type="submit">Update privacy settings</button></form><p class="response" id="profile-response"></p></div></div></section>
+ <section class="module" id="connect"><div class="module-heading"><div><p class="kicker">08 / CAMPUS CONNECT</p><h2>Find your future collaborators.</h2><p>Discover opt-in student profiles and interest-based communities. Private profiles are never publicly listed.</p></div><span class="module-icon">⌁</span></div><div class="dual-layout"><div class="surface"><h3>Communities</h3><div id="community-list"></div></div><div class="surface"><h3>Student connections</h3><div id="profile-list"></div><form id="profile-form"><label for="profile-interests">Your interests (comma separated)</label><input id="profile-interests" placeholder="AI, Cybersecurity, Web Development"><label class="checkline"><input id="public-profile" type="checkbox"> Make my name and interests discoverable</label><button type="submit">Update privacy settings</button></form><p class="response" id="profile-response"></p></div></div></section>
 
  <section class="module" id="careers"><div class="module-heading"><div><p class="kicker">09 / SMART CAREER GUIDANCE</p><h2>Choose a path. Build your skills.</h2><p>Explore explainable skills-based recommendations. The current model is transparent rules rather than pretending to be an AI prediction.</p></div><span class="module-icon">◇</span></div><div class="surface"><form id="career-form" class="inline-form"><label for="career-interests">Technical interests</label><input id="career-interests" required placeholder="Cybersecurity, Python, Networks" value="Cybersecurity, Python"><button type="submit">Explore career paths</button></form><div id="career-results" class="career-grid"></div></div></section>
 
@@ -82,7 +82,7 @@
 </main>
 </div></div>
 
-<dialog id="login-modal"><form method="dialog" id="close-modal"><button class="close-btn" type="submit" aria-label="Close dialog">✕</button></form><h2>Join Horizon Connect</h2><p>Use your own account for QR passes, event participation and voting.</p><div class="auth-tabs"><button id="show-login" type="button" class="selected">Sign in</button><button id="show-register" type="button">Create account</button></div><form id="login-form"><label>Email<input type="email" name="email" required autocomplete="username"></label><label>Password<input type="password" name="password" required autocomplete="current-password"></label><button type="submit">Sign in securely</button></form><form id="register-form" hidden><label>Name<input name="name" minlength="2" maxlength="90" required></label><label>Email<input type="email" name="email" required></label><label>Password (12+ characters)<input type="password" name="password" minlength="12" required></label><label>Role<select name="role"><option value="student">Student</option><option value="visitor">Visitor</option></select></label><button type="submit">Create account</button></form><p id="auth-response" role="status"></p></dialog>
+<dialog id="login-modal"><form method="dialog" id="close-modal"><button class="close-btn" type="submit" aria-label="Close dialog">✕</button></form><h2>Join Campus Connect</h2><p>Use your own account for QR passes, event participation and voting.</p><div class="auth-tabs"><button id="show-login" type="button" class="selected">Sign in</button><button id="show-register" type="button">Create account</button></div><form id="login-form"><label>Email<input type="email" name="email" required autocomplete="username"></label><label>Password<input type="password" name="password" required autocomplete="current-password"></label><button type="submit">Sign in securely</button></form><form id="register-form" hidden><label>Name<input name="name" minlength="2" maxlength="90" required></label><label>Email<input type="email" name="email" required></label><label>Password (12+ characters)<input type="password" name="password" minlength="12" required></label><label>Role<select name="role"><option value="student">Student</option><option value="visitor">Visitor</option></select></label><button type="submit">Create account</button></form><p id="auth-response" role="status"></p></dialog>
 
 <dialog id="backend-modal"><form method="dialog"><button class="close-btn" aria-label="Close connection dialog">✕</button></form><h2>Connect Horizon backend</h2><p>The public GitHub Pages site cannot host Python or MySQL. Connect your deployed API to activate registration, AI, votes, attendance, and live multiuser features.</p><form id="backend-form"><label for="api-url">API origin (HTTPS)</label><input type="url" id="api-url" placeholder="https://your-horizon-api.example" required><button type="submit">Test connection</button></form><p id="backend-result" role="status"></p><small>Do not enter API keys here. Gemini credentials and administrator secrets belong on the server.</small></dialog>
 <script type="module" src="./portal.js"></script>
